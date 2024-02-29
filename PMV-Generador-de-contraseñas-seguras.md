@@ -10,7 +10,7 @@ Interfaz sencilla con un botón para generar contraseñas.
 No se requiere registro para acceder al generador.
 Personalización Limitada:
 
-Permite ajustar la longitud de la contraseña.
+Permite ajustar la longitud de la contraseña entre 5 a 10 caracteres.
 Incluye una opción básica para incluir caracteres especiales.
 Visualización de Contraseñas:
 
