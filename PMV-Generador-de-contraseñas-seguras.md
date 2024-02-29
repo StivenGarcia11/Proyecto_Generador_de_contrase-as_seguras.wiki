@@ -12,6 +12,7 @@ Personalización Limitada:
 
 Permite ajustar la longitud de la contraseña entre 5 a 10 caracteres.
 Incluye una opción básica para incluir caracteres especiales.
+
 Visualización de Contraseñas:
 
 Muestra la contraseña generada en un campo de texto.
@@ -20,6 +21,7 @@ Sin Almacenamiento:
 
 No almacena ni guarda las contraseñas generadas.
 Cada generación crea una contraseña única temporal.
+
 Accesibilidad:
 
 Se puede acceder a través de un navegador web sin necesidad de descargar o instalar ninguna aplicación.
@@ -27,6 +29,7 @@ Consejos de Seguridad:
 
 Proporciona breves consejos sobre la creación de contraseñas seguras.
 Educa a los usuarios sobre buenas prácticas de seguridad.
+
 Objetivo del PMV:
 
 se presenta como una herramienta básica para usuarios que buscan generar contraseñas seguras de manera rápida y sin complicaciones. Este PMV se enfoca en la simplicidad y accesibilidad, permitiendo a los usuarios experimentar con un generador de contraseñas básico sin comprometer la seguridad.
